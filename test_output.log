@@ -1,0 +1,330 @@
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+ RUN  v2.1.9 /Users/devHarish/vscode/playo/backend
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-03: Weak password boundary (< 6 chars)
+2026-05-17 06:37:48 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:48 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-03: Weak password boundary (< 6 chars)
+2026-05-17 06:37:49 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:49 +0000] "POST /api/auth/login HTTP/1.1" 200 388 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-03: Weak password boundary (< 6 chars)
+2026-05-17 06:37:49 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:49 +0000] "POST /api/auth/register HTTP/1.1" 400 68 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-04: Missing required fields in registration
+2026-05-17 06:37:49 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:49 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-04: Missing required fields in registration
+2026-05-17 06:37:50 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:50 +0000] "POST /api/auth/login HTTP/1.1" 200 388 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-04: Missing required fields in registration
+2026-05-17 06:37:50 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:50 +0000] "POST /api/auth/register HTTP/1.1" 400 67 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-05: Invalid email format validation
+2026-05-17 06:37:50 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:50 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-05: Invalid email format validation
+2026-05-17 06:37:51 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:51 +0000] "POST /api/auth/login HTTP/1.1" 200 388 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-05: Invalid email format validation
+2026-05-17 06:37:51 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:51 +0000] "POST /api/auth/register HTTP/1.1" 201 364 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-07: Login Wrong Password
+2026-05-17 06:37:52 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:52 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-07: Login Wrong Password
+2026-05-17 06:37:52 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:52 +0000] "POST /api/auth/login HTTP/1.1" 200 388 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-07: Login Wrong Password
+2026-05-17 06:37:52 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:52 +0000] "POST /api/auth/login HTTP/1.1" 401 55 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-08: Non-existent user login
+2026-05-17 06:37:53 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:53 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-08: Non-existent user login
+2026-05-17 06:37:54 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:54 +0000] "POST /api/auth/login HTTP/1.1" 200 388 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-08: Non-existent user login
+2026-05-17 06:37:54 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:54 +0000] "POST /api/auth/login HTTP/1.1" 401 55 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-01: Access admin endpoint /api/users as normal user
+2026-05-17 06:37:54 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:54 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-01: Access admin endpoint /api/users as normal user
+2026-05-17 06:37:55 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:55 +0000] "POST /api/auth/login HTTP/1.1" 200 388 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-01: Access admin endpoint /api/users as normal user
+2026-05-17 06:37:55 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:55 +0000] "GET /api/users HTTP/1.1" 403 51 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-02: Call admin endpoint unauthenticated
+2026-05-17 06:37:55 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:55 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-02: Call admin endpoint unauthenticated
+2026-05-17 06:37:56 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:56 +0000] "POST /api/auth/login HTTP/1.1" 200 388 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-02: Call admin endpoint unauthenticated
+2026-05-17 06:37:56 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:56 +0000] "GET /api/users HTTP/1.1" 401 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 2. Cities CRUD Operations > API-32 & API-33: GET, POST, PUT, DELETE Cities
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "POST /api/auth/login HTTP/1.1" 200 391 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 2. Cities CRUD Operations > API-32 & API-33: GET, POST, PUT, DELETE Cities
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 2. Cities CRUD Operations > API-32 & API-33: GET, POST, PUT, DELETE Cities
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "GET /api/cities HTTP/1.1" 200 234 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 2. Cities CRUD Operations > API-32 & API-33: GET, POST, PUT, DELETE Cities
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "POST /api/cities HTTP/1.1" 201 221 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 2. Cities CRUD Operations > API-32 & API-33: GET, POST, PUT, DELETE Cities
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "PUT /api/cities/6a0914ed2e44f43d6bb6ac98 HTTP/1.1" 200 225 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 2. Cities CRUD Operations > API-32 & API-33: GET, POST, PUT, DELETE Cities
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "DELETE /api/cities/6a0914ed2e44f43d6bb6ac98 HTTP/1.1" 200 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 3. Sports CRUD Operations > API-30 & API-31: GET, POST, PUT, DELETE Sports
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+ADMIN LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 3. Sports CRUD Operations > API-30 & API-31: GET, POST, PUT, DELETE Sports
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 3. Sports CRUD Operations > API-30 & API-31: GET, POST, PUT, DELETE Sports
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "GET /api/sports HTTP/1.1" 200 333 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 3. Sports CRUD Operations > API-30 & API-31: GET, POST, PUT, DELETE Sports
+2026-05-17 06:37:57 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:57 +0000] "POST /api/sports HTTP/1.1" 401 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 4. Venues CRUD & Reviews > API-12 to API-15: Manage Venues & Reviews
+2026-05-17 06:37:58 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:58 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+ADMIN LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 4. Venues CRUD & Reviews > API-12 to API-15: Manage Venues & Reviews
+2026-05-17 06:37:58 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:58 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 4. Venues CRUD & Reviews > API-12 to API-15: Manage Venues & Reviews
+2026-05-17 06:37:58 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:58 +0000] "POST /api/venues HTTP/1.1" 401 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-22: POST Cancel booking owner verify
+2026-05-17 06:37:58 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:58 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+ADMIN LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-22: POST Cancel booking owner verify
+2026-05-17 06:37:59 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:59 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-22: POST Cancel booking owner verify
+2026-05-17 06:37:59 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:59 +0000] "POST /api/bookings/6a0914ef2e44f43d6bb6acd9/cancel HTTP/1.1" 401 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-23 to API-25: GET Bookings and revenue metrics
+2026-05-17 06:37:59 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:59 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+ADMIN LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-23 to API-25: GET Bookings and revenue metrics
+2026-05-17 06:37:59 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:59 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-23 to API-25: GET Bookings and revenue metrics
+2026-05-17 06:37:59 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:59 +0000] "GET /api/bookings HTTP/1.1" 401 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 6. Users, Ratings, & Leaderboard > API-27 to API-29: Profile access, updates, list, and rating calculations
+2026-05-17 06:37:59 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:07:59 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+ADMIN LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 6. Users, Ratings, & Leaderboard > API-27 to API-29: Profile access, updates, list, and rating calculations
+2026-05-17 06:38:00 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:00 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 6. Users, Ratings, & Leaderboard > API-27 to API-29: Profile access, updates, list, and rating calculations
+2026-05-17 06:38:00 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:00 +0000] "GET /api/users/profile HTTP/1.1" 401 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 7. Match Events Modules > Events flow: host event, join event, view events
+2026-05-17 06:38:00 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:00 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+ADMIN LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 7. Match Events Modules > Events flow: host event, join event, view events
+2026-05-17 06:38:00 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:00 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 7. Match Events Modules > Events flow: host event, join event, view events
+2026-05-17 06:38:00 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:00 +0000] "POST /api/events HTTP/1.1" 401 54 "-" "-"
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 8. Injection Bounds > SEC-04: Prevent SQL/NoSQL Injection search parameter safety
+2026-05-17 06:38:01 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:01 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+ADMIN LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 8. Injection Bounds > SEC-04: Prevent SQL/NoSQL Injection search parameter safety
+2026-05-17 06:38:01 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:01 +0000] "POST /api/auth/login HTTP/1.1" 429 52 "-" "-"
+USER LOGIN FAIL: 429 { success: false, message: 'Too many auth attempts' }
+
+stdout | src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 8. Injection Bounds > SEC-04: Prevent SQL/NoSQL Injection search parameter safety
+2026-05-17 06:38:01 [32minfo[39m: ::ffff:127.0.0.1 - - [17/May/2026:01:08:01 +0000] "GET /api/venues?search={%22$gt%22:%22%22} HTTP/1.1" 200 83 "-" "-"
+
+ ❯ src/__tests__/integration.test.js (15 tests | 7 failed) 16536ms
+   ✓ Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-03: Weak password boundary (< 6 chars) 2002ms
+   ✓ Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-04: Missing required fields in registration 1107ms
+   × Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-05: Invalid email format validation 1392ms
+     → expected 201 to be 400 // Object.is equality
+   ✓ Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-07: Login Wrong Password 1371ms
+   ✓ Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-08: Non-existent user login 1134ms
+   ✓ Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-01: Access admin endpoint /api/users as normal user 1231ms
+   ✓ Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > SEC-02: Call admin endpoint unauthenticated 1170ms
+   ✓ Full Playo API Contract & Guard Integration Tests > 2. Cities CRUD Operations > API-32 & API-33: GET, POST, PUT, DELETE Cities 858ms
+   × Full Playo API Contract & Guard Integration Tests > 3. Sports CRUD Operations > API-30 & API-31: GET, POST, PUT, DELETE Sports 584ms
+     → expected 401 to be 201 // Object.is equality
+   × Full Playo API Contract & Guard Integration Tests > 4. Venues CRUD & Reviews > API-12 to API-15: Manage Venues & Reviews 557ms
+     → expected 401 to be 201 // Object.is equality
+   × Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-22: POST Cancel booking owner verify 574ms
+     → expected 401 to be 200 // Object.is equality
+   × Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-23 to API-25: GET Bookings and revenue metrics 575ms
+     → expected 401 to be 200 // Object.is equality
+   × Full Playo API Contract & Guard Integration Tests > 6. Users, Ratings, & Leaderboard > API-27 to API-29: Profile access, updates, list, and rating calculations 556ms
+     → expected 401 to be 200 // Object.is equality
+   × Full Playo API Contract & Guard Integration Tests > 7. Match Events Modules > Events flow: host event, join event, view events 582ms
+     → expected 401 to be 201 // Object.is equality
+   ✓ Full Playo API Contract & Guard Integration Tests > 8. Injection Bounds > SEC-04: Prevent SQL/NoSQL Injection search parameter safety 575ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 7 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 1. Authentication Failures & Guards > A-05: Invalid email format validation
+AssertionError: expected 201 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 201
+
+ ❯ src/__tests__/integration.test.js:129:30
+    127|         password: 'password123'
+    128|       });
+    129|       expect(res.statusCode).toBe(400);
+       |                              ^
+    130|       expect(res.body.success).toBe(false);
+    131|     });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/7]⎯
+
+ FAIL  src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 3. Sports CRUD Operations > API-30 & API-31: GET, POST, PUT, DELETE Sports
+AssertionError: expected 401 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 401
+
+ ❯ src/__tests__/integration.test.js:218:34
+    216|           courtType: 'both'
+    217|         });
+    218|       expect(postRes.statusCode).toBe(201);
+       |                                  ^
+    219| 
+    220|       // 3. PUT edit sport
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/7]⎯
+
+ FAIL  src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 4. Venues CRUD & Reviews > API-12 to API-15: Manage Venues & Reviews
+AssertionError: expected 401 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 401
+
+ ❯ src/__tests__/integration.test.js:259:34
+    257|           timings: { open: '08:00', close: '20:00' }
+    258|         });
+    259|       expect(postRes.statusCode).toBe(201);
+       |                                  ^
+    260|       const venueId = postRes.body.venue._id;
+    261| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/7]⎯
+
+ FAIL  src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-22: POST Cancel booking owner verify
+AssertionError: expected 401 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 401
+
+ ❯ src/__tests__/integration.test.js:299:36
+    297|         .post(`/api/bookings/${testBooking._id}/cancel`)
+    298|         .set('Authorization', `Bearer ${userToken}`);
+    299|       expect(cancelRes.statusCode).toBe(200);
+       |                                    ^
+    300|       expect(cancelRes.body.success).toBe(true);
+    301|     });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/7]⎯
+
+ FAIL  src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 5. Bookings Cancel & Admin KPIs > API-23 to API-25: GET Bookings and revenue metrics
+AssertionError: expected 401 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 401
+
+ ❯ src/__tests__/integration.test.js:308:34
+    306|         .get('/api/bookings')
+    307|         .set('Authorization', `Bearer ${adminToken}`);
+    308|       expect(bookRes.statusCode).toBe(200);
+       |                                  ^
+    309| 
+    310|       // 2. GET bookings revenue stats as Admin
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/7]⎯
+
+ FAIL  src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 6. Users, Ratings, & Leaderboard > API-27 to API-29: Profile access, updates, list, and rating calculations
+AssertionError: expected 401 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 401
+
+ ❯ src/__tests__/integration.test.js:325:34
+    323|         .get('/api/users/profile')
+    324|         .set('Authorization', `Bearer ${userToken}`);
+    325|       expect(profRes.statusCode).toBe(200);
+       |                                  ^
+    326|       expect(profRes.body.user.name).toBe('Integration User');
+    327| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/7]⎯
+
+ FAIL  src/__tests__/integration.test.js > Full Playo API Contract & Guard Integration Tests > 7. Match Events Modules > Events flow: host event, join event, view events
+AssertionError: expected 401 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 401
+
+ ❯ src/__tests__/integration.test.js:371:34
+    369|           location: { city: testCity._id }
+    370|         });
+    371|       expect(hostRes.statusCode).toBe(201);
+       |                                  ^
+    372|       const eventId = hostRes.body.event._id;
+    373| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯
+
+ Test Files  1 failed (1)
+      Tests  7 failed | 8 passed (15)
+   Start at  06:37:44
+   Duration  17.57s (transform 31ms, setup 294ms, collect 78ms, tests 16.54s, environment 0ms, prepare 179ms)
+
