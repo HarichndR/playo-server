@@ -1,19 +1,42 @@
-# Remove node_modules from git tracking
-git rm -r --cached node_modules
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# Create .gitignore if not exists
-touch .gitignore
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# Add node_modules and cache
-echo "node_modules/" >> .gitignore
-echo ".env" >> .gitignore
-echo ".cache/" >> .gitignore
+# testing
+/coverage
 
-# Commit changes
-git add .gitignore
-git commit -m "Remove node_modules and add gitignore"
+# next.js
+/.next/
+/out/
 
-# Push again
-git push origin mainnode_modules/
-.env
-.cache/
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+/scripts
